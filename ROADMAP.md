@@ -1,5 +1,9 @@
 # Roadmap — Module Template / SlyTemplate
 
+## Continuité du pilotage — 2026-12-16
+
+V1 accepté avec dettes selon la décision historique ci-dessous. Le graphe TODO de phase 2 est une projection de préparation historique, pas un état actif. Les rapports existants par lot sont les preuves à rapprocher des gates, sans inventer des missions/tâches : [LOT1](evidence/SLYDESIGN-LOT1-IMPLEMENTATION-REPORT.md) · [LOT2](evidence/SLYDESIGN-LOT2-IMPLEMENTATION-REPORT.md) · [LOT3](evidence/SLYDESIGN-LOT3-IMPLEMENTATION-REPORT.md) · [LOT4](evidence/SLYDESIGN-LOT4-IMPLEMENTATION-REPORT.md) · [LOT5](evidence/SLYDESIGN-LOT5-IMPLEMENTATION-REPORT.md) · [LOT6](evidence/SLYDESIGN-LOT6-IMPLEMENTATION-REPORT.md). Lot 7 : gate référencée ci-dessous, rapport dédié non identifié dans le relevé GitHub. Le chantier downstream interprojet apparaît dans l'[ARC SlyPlatform TEMPLATE-DOWNSTREAM-COMPLETION](https://github.com/hikma01/slyplatform/blob/c1424d8d7be2c7bb345da440dd397f5f459a8426/02-ARCS/TEMPLATE-DOWNSTREAM-COMPLETION/ARC.md) ; sa clôture CC est à confirmer par son propriétaire. ARC autonome SlyTemplate / tâches historiques / méthode d'origine non démontrés. Ne pas créer de nouvel ARC par défaut. Respecter la [release SlyMethod publiée](https://github.com/hikma01/slymethod/blob/main/09_Releases/METHOD_RELEASE.md) pour la prochaine étape autorisée.
+
 ```yaml
 artifact_id: ROADMAP-SLYDESIGN-001
 artifact_type: ROADMAP
